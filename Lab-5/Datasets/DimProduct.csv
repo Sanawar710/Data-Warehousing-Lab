@@ -1,0 +1,19 @@
+ProductID,Product,Category,ListPrice,UnitCost
+P01,UltraBook 14,Laptops,950,760
+P02,ProBook 15,Laptops,1200,980
+P03,Gaming Laptop X,Laptops,1500,1230
+P04,Galaxy S,Phones,900,660
+P05,Pixel P,Phones,800,560
+P06,Horizon Z Phone,Phones,1100,820
+P07,NoiseCancel Headphones,Audio,300,150
+P08,Wireless Earbuds,Audio,130,55
+P09,Bluetooth Speaker,Audio,90,40
+P10,SmartWatch 2,Wearables,250,120
+P11,Fitness Band,Wearables,60,22
+P12,USB-C Charger,Accessories,25,8
+P13,Laptop Sleeve,Accessories,30,11
+P14,Wireless Mouse,Accessories,35,13
+P15,Mechanical Keyboard,Accessories,110,55
+P16,Power Bank 20k,Accessories,45,18
+P17,Webcam HD,Accessories,70,32
+P18,HDMI Cable,Accessories,15,4

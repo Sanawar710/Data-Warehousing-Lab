@@ -1,0 +1,43 @@
+PlayerID,FullName,Nationality,Position,DOB,Height,MarketValue,ClubID,Goals,Caps,Rating
+P1001,Lionel Messi,Argentina,Fwd,1987-06-24,184,€179.0M,CL02,76,169,86.9
+P1002,Cristiano Ronaldo,Portugal,Forward,1985-02-05,192 cm,€143.0M,CL13,0,167,79.3
+P1003,Kylian Mbappe,France,FORWARD,1998-12-20,183,€175.0M,CL14,50,74,83.6
+P1004,Kevin De Bruyne ,Belgium, Midfielder,1991-06-28,170 cm,€79M,CL12,68,84,82.6
+P1005,Luka Modric ,Croatia,Mid,1985-09-09,182 cm,€ 89M,CL12,74,151,86.0
+P1006,Neymar Jr,Brazil,Forward,1992-02-05,181,€143M,CL09,66,16,87.2
+P1007,Robert Lewandowski,Poland,Forward,1988-08-21,171,€ 144M,CL09,18,133,92.1
+P1008,Harry Kane,England,Forward ,1993-07-28,190,€116M,CL08,51,88,86.8
+P1009,Virgil van Dijk,Netherlands,Defender ,1991-07-08,177,€70.0M,CL07,19,177,92.1
+P1010,Mohamed Salah,Egypt,FORWARD,1992-06-15,176 cm,€93M,CL06,63,121,86.9
+P1011,Sadio Mane,Senegal,Forward,1992-04-10,182,€ 116M,CL15,23,118,91.5
+P1012,Manuel Neuer,Germany,GK,1986-03-27,171,€54.0M,CL15,57,13,79.5
+P1013,Sergio Ramos,Spain,Defender ,1986-03-30,174 cm,€59M,CL02,5,149,93.3
+P1014,Toni Kroos,Germany,midfielder,1990-01-04,186,€143M,CL01,92,44,86.7
+P1015,Paul Pogba,France, Midfielder,1993-03-15,177,€39M,CL15,20,44,90.5
+P1016,Antoine Griezmann ,France,FORWARD,1991-03-21,184,€54.0M,CL07,13,109,92.2
+P1017,Thibaut Courtois,Belgium,goalkeeper,1992-05-11,168,€ 22M,CL15,41,87,85.2
+P1018,Son Heung-min,Korea Republic,forward,1992-07-08,173,€41M,CL10,26,121,88.0
+P1019,Karim Benzema ,France,forward,1987-12-19,169 cm,€58.0M,CL02,82,149,92.9
+P1020,Joshua Kimmich,Germany,Mid,1995-02-08,172 cm,€172.0M,CL11,66,45,80.6
+P1021,Bruno Fernandes,Portugal,Mid,1994-09-08,170 cm,€86.0M,CL09,44,54,82.2
+P1022,Vinicius Junior,Brazil,forward,2000-07-12,183 cm,€99M,CL03,67,80,91.1
+P1023,Pedri,Spain,midfielder,2002-11-25,188 cm,€74M,CL02,85,56,93.4
+P1024,Jude Bellingham,England,midfielder,2003-06-29,185,€59M,CL11,91,81,86.9
+P1025,Erling Haaland,Norway,FORWARD,2000-07-21,185,€ 49M,CL10,12,121,80.7
+P1026,Rodri,Spain, Midfielder,1996-06-22,171 cm,€ 115M,CL03,75,26,82.7
+P1027,Casemiro,Brazil,Midfielder,1992-02-23,196,€64.0M,CL01,7,34,81.8
+P1028,Alisson Becker,Brazil,goalkeeper,1992-10-02,195 cm,€ 75M,CL10,77,170,88.5
+P1029,Federico Valverde,Uruguay,Mid,1998-07-22,181 cm,€179M,CL04,47,138,88.9
+P1030,Achraf Hakimi,Morocco,Defender,1998-11-04,191 cm,€ 90M,CL14,88,94,82.6
+P1031,Hirving Lozano,Mexico,forward,1995-07-30,196,€ 22M,CL07,25,153,78.9
+P1032,Christian Pulisic,USA,FORWARD,1998-09-18,184 cm,€71M,,83,87,78.5
+P1033,Dusan Vlahovic,Serbia,Fwd,2000-01-28,181,€177.0M,CL07,23,148,78.5
+P1034,Dominik Szoboszlai,Hungary, Midfielder,2000-10-25,193 cm,€47.0M,CL07,2,80,86.7
+P1035,Victor Osimhen,Nigeria,Fwd,1998-12-29,194,€42.0M,CL11,83,141,91.1
+P1036,Riyad Mahrez,Algeria,Forward ,1991-02-21,194,€ 27M,,7,66,88.9
+P1037,Andrew Robertson,Scotland,Defender ,1994-03-11,175,€ 116M,CL06,25,105,83.7
+P1038,Marquinhos,Brazil,defender,1994-05-14,186,€67.0M,CL15,80,115,80.5
+P1039,Nicolo Barella,Italy,Midfielder,1997-02-07,181,€28.0M,CL14,38,105,86.7
+P1040,Phil Foden,England,midfielder,2000-05-28,195,€146M,CL01,5,110,84.1
+P1004,Kevin De Bruyne ,Belgium, Midfielder,1991-06-28,170 cm,€79M,CL12,68,84,82.6
+P1011,Sadio Mane,Senegal,Forward,1992-04-10,182,€ 116M,CL15,23,118,91.5

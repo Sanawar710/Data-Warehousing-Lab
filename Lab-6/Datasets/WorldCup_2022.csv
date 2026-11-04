@@ -1,0 +1,65 @@
+MatchID,MatchDate,Year,Stage,HomeTeam,AwayTeam,HomeScore,AwayScore,Attendance,HostCountry
+2022-M001,2022-12-26,2022,Group Stage,England,Netherlands,2,0,69424,Qatar
+2022-M002,2022-11-27,2022,Group Stage,Denmark,Senegal,2,2,86716,Qatar
+2022-M003,2022-12-23,2022,Group Stage,Brazil,Egypt,2,3,38204,Qatar
+2022-M004,2022-11-21,2022,Group Stage,Costa Rica,Algeria,0,2,66032,Qatar
+2022-M005,2022-11-27,2022,Round of 16,Norway,Cameroon,4,3,60429,Qatar
+2022-M006,2022-12-24,2022,Round of 16,Belgium,USA,5,4,86373,Qatar
+2022-M007,2022-11-22,2022,Quarter-final,Japan,Brazil,5,2,38228,Qatar
+2022-M008,2022-12-18,2022,Quarter-final,Ecuador,Spain,3,4,30301,Qatar
+2022-M009,2022-12-21,2022,Round of 16,Argentina,Australia,3,0,27589,Qatar
+2022-M010,2022-11-16,2022,Final,Denmark,Qatar,0,2,42315,Qatar
+2022-M011,2022-11-04,2022,Group Stage,Netherlands,Morocco,2,1,69890,Qatar
+2022-M012,2022-11-01,2022,Group Stage,Ecuador,Denmark,2,1,77599,Qatar
+2022-M013,2022-11-21,2022,Round of 16,Mexico,Senegal,1,2,43753,Qatar
+2022-M014,2022-12-14,2022,Group Stage,Japan,Mexico,0,3,49118,Qatar
+2022-M015,2022-12-07,2022,Round of 16,Ghana,Norway,2,1,77907,Qatar
+2022-M016,2022-12-24,2022,Group Stage,Serbia,Egypt,1,2,55145,Qatar
+2022-M017,2022-11-06,2022,Group Stage,Netherlands,Senegal,4,3,54796,Qatar
+2022-M018,2022-12-02,2022,Group Stage,Portugal,Egypt,5,0,83288,Qatar
+2022-M019,2022-11-25,2022,Group Stage,Croatia,Qatar,4,4,45606,Qatar
+2022-M020,2022-11-14,2022,Group Stage,Poland,France,5,0,33487,Qatar
+2022-M021,2022-12-08,2022,Round of 16,Senegal,Netherlands,2,4,25886,Qatar
+2022-M022,2022-11-22,2022,Group Stage,Italy,Portugal,3,2,58933,Qatar
+2022-M023,2022-12-25,2022,Group Stage,Croatia,Hungary,2,2,36754,Qatar
+2022-M024,2022-12-13,2022,Round of 16,USA,Russia,4,0,25029,Qatar
+2022-M025,2022-11-03,2022,Group Stage,Argentina,Brazil,5,2,26222,Qatar
+2022-M026,2022-11-01,2022,Group Stage,Argentina,France,3,0,77663,Qatar
+2022-M027,2022-11-20,2022,Group Stage,Mexico,Nigeria,0,2,38069,Qatar
+2022-M028,2022-11-02,2022,Round of 16,Cameroon,Denmark,3,4,31316,Qatar
+2022-M029,2022-12-14,2022,Group Stage,Qatar,Croatia,0,2,48296,Qatar
+2022-M030,2022-11-03,2022,Group Stage,Korea Republic,Argentina,1,4,27551,Qatar
+2022-M031,2022-12-02,2022,Group Stage,Algeria,Netherlands,0,0,50562,Qatar
+2022-M032,2022-12-07,2022,Group Stage,Egypt,Australia,3,0,48034,Qatar
+2022-M033,2022-12-06,2022,Group Stage,Nigeria,Belgium,0,1,27768,Qatar
+2022-M034,2022-12-17,2022,Quarter-final,Hungary,Switzerland,3,0,76560,Qatar
+2022-M035,2022-12-16,2022,Quarter-final,Korea Republic,Italy,1,4,29426,Qatar
+2022-M036,2022-12-24,2022,Quarter-final,Mexico,Morocco,3,0,56894,Qatar
+2022-M037,2022-12-22,2022,Group Stage,Cameroon,Russia,0,2,32860,Qatar
+2022-M038,2022-12-05,2022,Round of 16,England,Scotland,3,0,55854,Qatar
+2022-M039,2022-11-27,2022,Group Stage,Norway,Serbia,0,3,40060,Qatar
+2022-M040,2022-11-27,2022,Group Stage,Qatar,Cameroon,3,4,84212,Qatar
+2022-M041,2022-11-27,2022,Round of 16,Switzerland,Mexico,2,4,34052,Qatar
+2022-M042,2022-11-09,2022,Quarter-final,Italy,Qatar,2,1,74108,Qatar
+2022-M043,2022-11-14,2022,Group Stage,Hungary,Costa Rica,1,4,68199,Qatar
+2022-M044,2022-12-20,2022,Round of 16,Korea Republic,Algeria,4,1,45324,Qatar
+2022-M045,2022-12-05,2022,Group Stage,Argentina,Scotland,1,3,39658,Qatar
+2022-M046,2022-12-15,2022,Group Stage,Argentina,Uruguay,0,3,67419,Qatar
+2022-M047,2022-11-04,2022,Group Stage,Ecuador,Australia,0,2,32895,Qatar
+2022-M048,2022-12-15,2022,Round of 16,Brazil,France,1,1,34385,Qatar
+2022-M049,2022-12-11,2022,Round of 16,Uruguay,USA,5,3,37752,Qatar
+2022-M050,2022-11-21,2022,Round of 16,Germany,Denmark,3,0,33751,Qatar
+2022-M051,2022-12-04,2022,Group Stage,Qatar,England,1,0,87973,Qatar
+2022-M052,2022-11-12,2022,Group Stage,Switzerland,Belgium,0,1,60631,Qatar
+2022-M053,2022-12-13,2022,Group Stage,Qatar,Serbia,1,2,57159,Qatar
+2022-M054,2022-12-10,2022,Group Stage,Senegal,Serbia,0,0,86814,Qatar
+2022-M055,2022-11-24,2022,Quarter-final,Brazil,Croatia,3,1,72138,Qatar
+2022-M056,2022-12-16,2022,Group Stage,Denmark,Croatia,5,0,84467,Qatar
+2022-M057,2022-11-09,2022,Group Stage,USA,Croatia,3,2,27316,Qatar
+2022-M058,2022-12-20,2022,Group Stage,Russia,Argentina,0,2,32098,Qatar
+2022-M059,2022-11-13,2022,Group Stage,Mexico,Argentina,1,1,35255,Qatar
+2022-M060,2022-11-04,2022,Group Stage,Italy,Algeria,2,0,59850,Qatar
+2022-M061,2022-12-05,2022,Group Stage,Norway,France,4,1,62185,Qatar
+2022-M062,2022-12-01,2022,Round of 16,Germany,Netherlands,4,3,29312,Qatar
+2022-M063,2022-11-27,2022,Group Stage,Germany,France,5,1,86707,Qatar
+2022-M064,2022-12-07,2022,Round of 16,Ecuador,Uruguay,1,3,86533,Qatar

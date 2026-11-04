@@ -1,0 +1,31 @@
+CustomerID,CustomerName,City,Segment
+C01,Ali Siddiqui,Faisalabad,Corporate
+C02,Sara Siddiqui,Faisalabad,Small Business
+C03,Bilal Butt,Lahore,Small Business
+C04,Ayesha Siddiqui,Multan,Small Business
+C05,Hamza Sheikh,Islamabad,Corporate
+C06,Fatima Qureshi,Lahore,Consumer
+C07,Usman Chaudhry,Multan,Small Business
+C08,Zainab Khan,Faisalabad,Corporate
+C09,Ahmed Siddiqui,Multan,Small Business
+C10,Hina Farooq,Multan,Consumer
+C11,Omar Farooq,Islamabad,Small Business
+C12,Mariam Malik,Islamabad,Consumer
+C13,Saad Butt,Lahore,Small Business
+C14,Nida Khan,Peshawar,Corporate
+C15,Tariq Siddiqui,Faisalabad,Consumer
+C16,Rabia Chaudhry,Lahore,Small Business
+C17,Kamran Qureshi,Peshawar,Consumer
+C18,Sana Malik,Peshawar,Small Business
+C19,Faisal Qureshi,Peshawar,Small Business
+C20,Iqra Malik,Multan,Corporate
+C21,Imran Raza,Lahore,Small Business
+C22,Noor Qureshi,Islamabad,Consumer
+C23,Yasir Farooq,Islamabad,Corporate
+C24,Amna Malik,Karachi,Corporate
+C25,Danish Malik,Islamabad,Small Business
+C26,Komal Khan,Lahore,Consumer
+C27,Rizwan Khan,Peshawar,Corporate
+C28,Hira Hussain,Peshawar,Consumer
+C29,Asad Farooq,Multan,Consumer
+C30,Mehwish Qureshi,Karachi,Consumer

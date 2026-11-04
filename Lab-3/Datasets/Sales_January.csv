@@ -1,0 +1,163 @@
+OrderID,OrderDate,StoreID,StoreName,City,Region,ProductID,ProductName,Category,CustomerType,PaymentMethod,Quantity,UnitPrice,Discount
+ORD-100001,2024-01-21,S01,Aroma Blue Area,Islamabad,North,P04,Americano,Coffee,Member,Wallet,1,400,
+ORD-100002,2024-01-03,S02,Aroma Saddar,Peshawar ,North,P09,Blueberry Muffin,bakery,Member,Wallet,2,350,0.15
+ORD-100002,2024-01-03,S02,Aroma Saddar,Peshawar,North,P04,Americano,coffee,Member,Wallet,3,400,0
+ORD-100003,2024-01-05,S02,Aroma Saddar,Peshawar,North,P02,Latte,COFFEE,Guest,Cash,1,480,0.05
+ORD-100004,2024-01-18,S01,Aroma Blue Area,Islamabad ,North,P14,Cheese Bagel,Snacks ,Guest,Cash,2,500,
+ORD-100004,2024-01-18,S01,Aroma Blue Area,Islamabad,North,P11,Butter Cookie,Bakery,Guest,Cash,2,180,0.05
+ORD-100005,2024-01-13,S03,Aroma Gulberg,Lahore,Central,P03,Cappuccino,Coffee,Guest,Wallet,1,520,0.05
+ORD-100005,2024-01-13,S03,Aroma Gulberg,Lahore,Central,P06,Green Tea,tea,Guest,Wallet,2,300,0
+ORD-100005,2024-01-13,S03,Aroma Gulberg,Lahore,Central,P13,Veg Bagel,Snacks,Guest,Wallet,2,450,0.15
+ORD-100006,2024-01-25,S01,Aroma Blue Area,Islamabad,North,P07,Karak Chai,TEA,Member,Cash,1,250,0.2
+ORD-100006,2024-01-25,S01,Aroma Blue Area,Islamabad,North,P05,Cold Brew,coffee,Member,Cash,1,550,0.1
+ORD-100006,2024-01-25,S01,Aroma Blue Area,Islamabad,North,P02,Latte,Coffee ,Member,Cash,2,480,0.05
+ORD-100007,2024-01-08,S02,Aroma Saddar,Peshawar,North,P14,Cheese Bagel,Snacks ,Guest,Cash,1,500,
+ORD-100007,2024-01-08,S02,Aroma Saddar,Peshawar,North,P02,Latte,COFFEE,Guest,Cash,1,480,0.1
+ORD-100008,2024-01-01,S06,Aroma Tariq Road,Karachi ,South,P13,Veg Bagel,snacks,Member,Wallet,1,450,
+ORD-100008,2024-01-01,S06,Aroma Tariq Road,Karachi,South,P05,Cold Brew,coffee,Member,Wallet,2,550,0.05
+ORD-100008,2024-01-01,S06,Aroma Tariq Road,Karachi ,South,P11,Butter Cookie,Bakery ,Member,Wallet,2,180,0.15
+ORD-100009,2024-01-06,S05,Aroma Clifton,Karachi ,South,P01,Espresso,COFFEE,Member,Wallet,1,350,0.05
+ORD-100010,2024-01-19,S01,Aroma Blue Area,Islamabad,North,P02,Latte,coffee,Member,Wallet,2,480,0
+ORD-100010,2024-01-19,S01,Aroma Blue Area,Islamabad,North,P13,Veg Bagel,Snacks ,Member,Wallet,1,450,0.15
+ORD-100011,2024-01-18,S06,Aroma Tariq Road,Karachi,South,P11,Butter Cookie,Bakery ,Member,Wallet,2,180,0.1
+ORD-100012,2024-01-03,S03,Aroma Gulberg, Lahore,Central,P10,Chocolate Brownie,Bakery,Member,Wallet,1,400,
+ORD-100012,2024-01-03,S03,Aroma Gulberg,Lahore,Central,P04,Americano,coffee,Member,Wallet,1,400,0.15
+ORD-100013,2024-01-18,S02,Aroma Saddar,Peshawar,North,P13,Veg Bagel,snacks,Guest,Cash,1,450,0.1
+ORD-100013,2024-01-18,S02,Aroma Saddar,Peshawar,North,P07,Karak Chai,Tea,Guest,Cash,2,250,0
+ORD-100013,2024-01-18,S02,Aroma Saddar,Peshawar ,North,P04,Americano,coffee,Guest,Cash,3,400,0
+ORD-100014,2024-01-14,S02,Aroma Saddar, Peshawar,North,P02,Latte,Coffee,Guest,Card,1,480,0.15
+ORD-100015,2024-01-27,S01,Aroma Blue Area,Islamabad ,North,P08,Croissant,Bakery,Member,Cash,1,320,
+ORD-100016,2024-01-13,S03,Aroma Gulberg,Lahore,Central,P12,Chicken Sandwich,Snacks ,Guest,Card,5,650,0.15
+ORD-100017,2024-01-10,S02,Aroma Saddar,Peshawar,North,P01,Espresso,Coffee ,Member,Wallet,1,350,0
+ORD-100017,2024-01-10,S02,Aroma Saddar,Peshawar,North,P12,Chicken Sandwich,Snacks,Member,Wallet,1,650,
+ORD-100018,2024-01-03,S06,Aroma Tariq Road,Karachi,South,P10,Chocolate Brownie,Bakery,Member,Card,1,400,0.2
+ORD-100019,2024-01-19,S05,Aroma Clifton,Karachi ,South,P12,Chicken Sandwich,snacks,Guest,Card,1,650,0.05
+ORD-100020,2024-01-15,S03,Aroma Gulberg,Lahore,Central,P10,Chocolate Brownie,Bakery ,Member,Cash,1,400,0
+ORD-100020,2024-01-15,S03,Aroma Gulberg,Lahore,Central,P02,Latte,COFFEE,Member,Cash,4,480,0
+ORD-100021,2024-01-18,S06,Aroma Tariq Road,Karachi,South,P13,Veg Bagel,snacks,Guest,Wallet,2,450,0.15
+ORD-100021,2024-01-18,S06,Aroma Tariq Road,Karachi,South,P11,Butter Cookie,Bakery,Guest,Wallet,3,180,0.05
+ORD-100021,2024-01-18,S06,Aroma Tariq Road,Karachi ,South,P09,Blueberry Muffin,Bakery ,Guest,Wallet,1,350,0.05
+ORD-100021,2024-01-18,S06,Aroma Tariq Road,Karachi,South,P01,Espresso,Coffee ,Guest,Wallet,2,350,0.05
+ORD-100022,2024-01-02,S01,Aroma Blue Area,Islamabad,North,P06,Green Tea,Tea,Guest,Card,3,300,0.05
+ORD-100023,2024-01-14,S05,Aroma Clifton,Karachi,South,P12,Chicken Sandwich,Snacks,Member,Cash,4,650,0.15
+ORD-100024,2024-01-05,S04,Aroma DHA,Lahore ,Central,P13,Veg Bagel,snacks,Member,Cash,5,450,0
+ORD-100025,2024-01-04,S03,Aroma Gulberg, Lahore,Central,P04,Americano,Coffee ,Guest,Wallet,5,400,0
+ORD-100025,2024-01-04,S03,Aroma Gulberg,Lahore,Central,P03,Cappuccino,coffee,Guest,Wallet,1,520,0.1
+ORD-100026,2024-01-04,S04,Aroma DHA,Lahore,Central,P14,Cheese Bagel,snacks,Member,Card,4,500,0.05
+ORD-100027,2024-01-08,S01,Aroma Blue Area,Islamabad,North,P14,Cheese Bagel,snacks,Member,Card,1,500,0.05
+ORD-100028,2024-01-27,S05,Aroma Clifton, Karachi,South,P05,Cold Brew,Coffee,Guest,Cash,1,550,0.05
+ORD-100029,2024-01-24,S03,Aroma Gulberg,Lahore,Central,P02,Latte,Coffee,Guest,Wallet,1,480,0.1
+ORD-100029,2024-01-24,S03,Aroma Gulberg,Lahore,Central,P07,Karak Chai,tea,Guest,Wallet,2,250,0
+ORD-100029,2024-01-24,S03,Aroma Gulberg,Lahore,Central,P10,Chocolate Brownie,bakery,Guest,Wallet,4,400,0.2
+ORD-100029,2024-01-24,S03,Aroma Gulberg,Lahore,Central,P04,Americano,COFFEE,Guest,Wallet,4,400,0.15
+ORD-100030,2024-01-23,S03,Aroma Gulberg,Lahore,Central,P07,Karak Chai,TEA,Member,Cash,2,250,0
+ORD-100031,2024-01-27,S01,Aroma Blue Area,Islamabad,North,P13,Veg Bagel,snacks,Guest,Card,2,450,0.05
+ORD-100032,2024-01-17,S04,Aroma DHA, Lahore,Central,P09,Blueberry Muffin,bakery,Member,Wallet,2,350,0.2
+ORD-100033,2024-01-08,S06,Aroma Tariq Road,Karachi,South,P03,Cappuccino,Coffee,Guest,Cash,1,520,0.1
+ORD-100033,2024-01-08,S06,Aroma Tariq Road,Karachi,South,P01,Espresso,Coffee ,Guest,Cash,2,350,0.1
+ORD-100033,2024-01-08,S06,Aroma Tariq Road,Karachi ,South,P13,Veg Bagel,snacks,Guest,Cash,2,450,0
+ORD-100034,2024-01-23,S05,Aroma Clifton,Karachi,South,P14,Cheese Bagel,Snacks ,Guest,Cash,1,500,0.1
+ORD-100034,2024-01-23,S05,Aroma Clifton,Karachi,South,P02,Latte,Coffee ,Guest,Cash,1,480,0.1
+ORD-100035,2024-01-29,S02,Aroma Saddar,Peshawar,North,P04,Americano,Coffee ,Guest,Card,3,400,0.05
+ORD-100036,2024-01-03,S06,Aroma Tariq Road,Karachi ,South,P06,Green Tea,Tea,Guest,Cash,4,300,0
+ORD-100037,2024-01-05,S06,Aroma Tariq Road,Karachi ,South,P06,Green Tea,Tea,Member,Cash,2,300,0.1
+ORD-100038,2024-01-29,S05,Aroma Clifton,Karachi,South,P01,Espresso,Coffee ,Member,Wallet,4,350,0.05
+ORD-100039,2024-01-14,S05,Aroma Clifton,Karachi,South,P07,Karak Chai,tea,Member,Card,1,250,0.1
+ORD-100040,2024-01-24,S02,Aroma Saddar,Peshawar,North,P09,Blueberry Muffin,Bakery,Guest,Cash,2,350,0
+ORD-100040,2024-01-24,S02,Aroma Saddar,Peshawar,North,P01,Espresso,COFFEE,Guest,Cash,1,350,0
+ORD-100040,2024-01-24,S02,Aroma Saddar,Peshawar,North,P07,Karak Chai,tea,Guest,Cash,1,250,0.1
+ORD-100040,2024-01-24,S02,Aroma Saddar, Peshawar,North,P10,Chocolate Brownie,bakery,Guest,Cash,1,400,0
+ORD-100041,2024-01-31,S03,Aroma Gulberg,Lahore ,Central,P11,Butter Cookie,Bakery,Member,Wallet,1,180,
+ORD-100042,2024-01-05,S02,Aroma Saddar,Peshawar ,North,P10,Chocolate Brownie,bakery,Member,Card,1,400,0.05
+ORD-100042,2024-01-05,S02,Aroma Saddar,Peshawar,North,P04,Americano,coffee,Member,Card,2,400,0
+ORD-100043,2024-01-01,S03,Aroma Gulberg,Lahore,Central,P04,Americano,Coffee,Guest,Card,1,400,0.05
+ORD-100043,2024-01-01,S03,Aroma Gulberg,Lahore,Central,P02,Latte,Coffee ,Guest,Card,1,480,
+ORD-100043,2024-01-01,S03,Aroma Gulberg,Lahore,Central,P10,Chocolate Brownie,bakery,Guest,Card,2,400,0
+ORD-100043,2024-01-01,S03,Aroma Gulberg,Lahore ,Central,P11,Butter Cookie,Bakery ,Guest,Card,5,180,0.1
+ORD-100044,2024-01-17,S06,Aroma Tariq Road,Karachi,South,P09,Blueberry Muffin,bakery,Guest,Wallet,1,350,0.2
+ORD-100044,2024-01-17,S06,Aroma Tariq Road,Karachi,South,P13,Veg Bagel,snacks,Guest,Wallet,4,450,0.05
+ORD-100044,2024-01-17,S06,Aroma Tariq Road, Karachi,South,P08,Croissant,bakery,Guest,Wallet,2,320,0.1
+ORD-100045,2024-01-06,S04,Aroma DHA, Lahore,Central,P06,Green Tea,TEA,Member,Card,2,300,0.05
+ORD-100045,2024-01-06,S04,Aroma DHA,Lahore,Central,P05,Cold Brew,Coffee ,Member,Card,1,550,0.1
+ORD-100045,2024-01-06,S04,Aroma DHA,Lahore,Central,P10,Chocolate Brownie,bakery,Member,Card,1,400,0.1
+ORD-100046,2024-01-08,S04,Aroma DHA,Lahore,Central,P06,Green Tea,tea,Member,Card,2,300,0.05
+ORD-100046,2024-01-08,S04,Aroma DHA,Lahore,Central,P08,Croissant,bakery,Member,Card,1,320,0.1
+ORD-100047,2024-01-24,S02,Aroma Saddar,Peshawar,North,P13,Veg Bagel,Snacks ,Guest,Cash,1,450,0
+ORD-100047,2024-01-24,S02,Aroma Saddar,Peshawar,North,P12,Chicken Sandwich,Snacks ,Guest,Cash,5,650,0.15
+ORD-100048,2024-01-07,S03,Aroma Gulberg, Lahore,Central,P01,Espresso,COFFEE,Member,Card,2,350,
+ORD-100049,2024-01-10,S06,Aroma Tariq Road,Karachi,South,P08,Croissant,bakery,Member,Wallet,2,320,0.1
+ORD-100049,2024-01-10,S06,Aroma Tariq Road,Karachi,South,P02,Latte,Coffee,Member,Wallet,1,480,0.1
+ORD-100049,2024-01-10,S06,Aroma Tariq Road,Karachi ,South,P01,Espresso,coffee,Member,Wallet,1,350,0
+ORD-100050,2024-01-10,S01,Aroma Blue Area,Islamabad,North,P07,Karak Chai,Tea,Member,Cash,2,250,0.2
+ORD-100050,2024-01-10,S01,Aroma Blue Area,Islamabad,North,P10,Chocolate Brownie,Bakery ,Member,Cash,4,400,0.05
+ORD-100051,2024-01-20,S01,Aroma Blue Area,Islamabad,North,P05,Cold Brew,coffee,Member,Cash,1,550,0
+ORD-100051,2024-01-20,S01,Aroma Blue Area,Islamabad,North,P11,Butter Cookie,bakery,Member,Cash,1,180,0.2
+ORD-100052,2024-01-23,S03,Aroma Gulberg,Lahore,Central,P05,Cold Brew,coffee,Guest,Cash,3,550,0.2
+ORD-100052,2024-01-23,S03,Aroma Gulberg, Lahore,Central,P13,Veg Bagel,Snacks,Guest,Cash,2,450,0.05
+ORD-100053,2024-01-10,S05,Aroma Clifton,Karachi,South,P12,Chicken Sandwich,snacks,Guest,Card,1,650,0.1
+ORD-100054,2024-01-03,S05,Aroma Clifton,Karachi,South,P10,Chocolate Brownie,Bakery ,Member,Card,1,400,0
+ORD-100054,2024-01-03,S05,Aroma Clifton,Karachi,South,P05,Cold Brew,Coffee,Member,Card,4,550,0.05
+ORD-100055,2024-01-17,S06,Aroma Tariq Road,Karachi,South,P10,Chocolate Brownie,Bakery,Guest,Card,1,400,0.1
+ORD-100056,2024-01-11,S06,Aroma Tariq Road, Karachi,South,P12,Chicken Sandwich,Snacks ,Member,Cash,1,650,0.1
+ORD-100057,2024-01-09,S03,Aroma Gulberg, Lahore,Central,P14,Cheese Bagel,snacks,Member,Card,3,500,0.1
+ORD-100057,2024-01-09,S03,Aroma Gulberg,Lahore,Central,P01,Espresso,Coffee ,Member,Card,2,350,0.1
+ORD-100057,2024-01-09,S03,Aroma Gulberg,Lahore,Central,P11,Butter Cookie,bakery,Member,Card,2,180,0.05
+ORD-100058,2024-01-01,S06,Aroma Tariq Road,Karachi ,South,P09,Blueberry Muffin,Bakery,Member,Wallet,1,350,0.1
+ORD-100059,2024-01-04,S04,Aroma DHA,Lahore,Central,P08,Croissant,bakery,Member,Wallet,2,320,0.05
+ORD-100059,2024-01-04,S04,Aroma DHA,Lahore,Central,P12,Chicken Sandwich,Snacks,Member,Wallet,1,650,0.15
+ORD-100059,2024-01-04,S04,Aroma DHA,Lahore,Central,P05,Cold Brew,Coffee,Member,Wallet,2,550,0
+ORD-100060,2024-01-14,S03,Aroma Gulberg,Lahore,Central,P05,Cold Brew,Coffee ,Guest,Cash,3,550,0.2
+ORD-100061,2024-01-16,S03,Aroma Gulberg,Lahore ,Central,P07,Karak Chai,TEA,Guest,Wallet,4,250,0
+ORD-100061,2024-01-16,S03,Aroma Gulberg,Lahore,Central,P08,Croissant,Bakery,Guest,Wallet,3,320,0.1
+ORD-100062,2024-01-30,S04,Aroma DHA,Lahore,Central,P11,Butter Cookie,Bakery ,Guest,Wallet,5,180,0
+ORD-100062,2024-01-30,S04,Aroma DHA,Lahore,Central,P03,Cappuccino,Coffee,Guest,Wallet,1,520,0.1
+ORD-100062,2024-01-30,S04,Aroma DHA,Lahore,Central,P08,Croissant,Bakery ,Guest,Wallet,2,320,
+ORD-100063,2024-01-26,S03,Aroma Gulberg,Lahore,Central,P11,Butter Cookie,bakery,Guest,Wallet,3,180,0.15
+ORD-100063,2024-01-26,S03,Aroma Gulberg,Lahore,Central,P02,Latte,Coffee,Guest,Wallet,4,480,0.1
+ORD-100064,2024-01-22,S03,Aroma Gulberg,Lahore ,Central,P02,Latte,Coffee ,Member,Wallet,3,480,0
+ORD-100065,2024-01-01,S01,Aroma Blue Area,Islamabad,North,P06,Green Tea,TEA,Guest,Cash,1,300,0
+ORD-100066,2024-01-06,S02,Aroma Saddar,Peshawar ,North,P07,Karak Chai,TEA,Member,Cash,2,250,0.1
+ORD-100066,2024-01-06,S02,Aroma Saddar, Peshawar,North,P10,Chocolate Brownie,Bakery ,Member,Cash,1,400,0.05
+ORD-100067,2024-01-29,S03,Aroma Gulberg,Lahore,Central,P06,Green Tea,TEA,Member,Cash,5,300,0.05
+ORD-100068,2024-01-15,S03,Aroma Gulberg,Lahore,Central,P02,Latte,COFFEE,Member,Card,2,480,0.2
+ORD-100068,2024-01-15,S03,Aroma Gulberg, Lahore,Central,P04,Americano,COFFEE,Member,Card,5,400,0.1
+ORD-100068,2024-01-15,S03,Aroma Gulberg,Lahore,Central,P07,Karak Chai,TEA,Member,Card,3,250,0
+ORD-100069,2024-01-29,S03,Aroma Gulberg,Lahore,Central,P04,Americano,Coffee,Member,Wallet,2,400,0
+ORD-100069,2024-01-29,S03,Aroma Gulberg,Lahore,Central,P11,Butter Cookie,Bakery,Member,Wallet,1,180,0.1
+ORD-100069,2024-01-29,S03,Aroma Gulberg,Lahore,Central,P14,Cheese Bagel,snacks,Member,Wallet,1,500,0.05
+ORD-100070,2024-01-05,S05,Aroma Clifton,Karachi,South,P05,Cold Brew,COFFEE,Guest,Wallet,1,550,0.1
+ORD-100070,2024-01-05,S05,Aroma Clifton,Karachi,South,P03,Cappuccino,coffee,Guest,Wallet,1,520,0
+ORD-100071,2024-01-22,S06,Aroma Tariq Road,Karachi ,South,P13,Veg Bagel,Snacks ,Guest,Wallet,1,450,0.05
+ORD-100072,2024-01-24,S06,Aroma Tariq Road,Karachi ,South,P11,Butter Cookie,Bakery ,Guest,Wallet,4,180,
+ORD-100073,2024-01-29,S05,Aroma Clifton,Karachi,South,P02,Latte,COFFEE,Guest,Wallet,2,480,0.1
+ORD-100074,2024-01-02,S01,Aroma Blue Area,Islamabad,North,P04,Americano,Coffee ,Guest,Card,4,400,0
+ORD-100075,2024-01-24,S06,Aroma Tariq Road,Karachi,South,P03,Cappuccino,Coffee ,Guest,Wallet,2,520,0.1
+ORD-100075,2024-01-24,S06,Aroma Tariq Road,Karachi,South,P07,Karak Chai,tea,Guest,Wallet,2,250,0
+ORD-100076,2024-01-12,S01,Aroma Blue Area,Islamabad,North,P11,Butter Cookie,Bakery,Guest,Wallet,1,180,0
+ORD-100076,2024-01-12,S01,Aroma Blue Area,Islamabad,North,P06,Green Tea,TEA,Guest,Wallet,1,300,0
+ORD-100076,2024-01-12,S01,Aroma Blue Area,Islamabad,North,P01,Espresso,coffee,Guest,Wallet,1,350,0.05
+ORD-100077,2024-01-07,S01,Aroma Blue Area, Islamabad,North,P14,Cheese Bagel,Snacks ,Member,Wallet,1,500,0
+ORD-100078,2024-01-05,S02,Aroma Saddar,Peshawar,North,P14,Cheese Bagel,snacks,Guest,Cash,1,500,0
+ORD-100079,2024-01-11,S01,Aroma Blue Area, Islamabad,North,P12,Chicken Sandwich,Snacks ,Member,Card,1,650,0
+ORD-100080,2024-01-12,S05,Aroma Clifton,Karachi,South,P10,Chocolate Brownie,bakery,Member,Card,2,400,0.15
+ORD-100080,2024-01-12,S05,Aroma Clifton,Karachi,South,P01,Espresso,Coffee ,Member,Card,1,350,0.1
+ORD-100081,2024-01-23,S04,Aroma DHA,Lahore,Central,P03,Cappuccino,COFFEE,Member,Cash,1,520,0.05
+ORD-100082,2024-01-10,S04,Aroma DHA,Lahore,Central,P02,Latte,coffee,Guest,Cash,3,480,0.15
+ORD-100082,2024-01-10,S04,Aroma DHA,Lahore,Central,P11,Butter Cookie,bakery,Guest,Cash,1,180,0.1
+ORD-100082,2024-01-10,S04,Aroma DHA,Lahore,Central,P13,Veg Bagel,snacks,Guest,Cash,1,450,0.05
+ORD-100083,2024-01-16,S01,Aroma Blue Area,Islamabad,North,P02,Latte,coffee,Member,Cash,2,480,0.05
+ORD-100084,2024-01-18,S05,Aroma Clifton, Karachi,South,P06,Green Tea,TEA,Guest,Wallet,3,300,0.1
+ORD-100085,2024-01-10,S03,Aroma Gulberg,Lahore,Central,P03,Cappuccino,COFFEE,Member,Wallet,1,520,0
+ORD-100085,2024-01-10,S03,Aroma Gulberg,Lahore,Central,P11,Butter Cookie,Bakery,Member,Wallet,3,180,0.2
+ORD-100086,2024-01-25,S05,Aroma Clifton,Karachi,South,P14,Cheese Bagel,snacks,Member,Wallet,1,500,0.05
+ORD-100086,2024-01-25,S05,Aroma Clifton,Karachi ,South,P12,Chicken Sandwich,Snacks,Member,Wallet,1,650,0.1
+ORD-100086,2024-01-25,S05,Aroma Clifton,Karachi,South,P05,Cold Brew,coffee,Member,Wallet,1,550,0.15
+ORD-100086,2024-01-25,S05,Aroma Clifton,Karachi,South,P01,Espresso,COFFEE,Member,Wallet,1,350,0.05
+ORD-100087,2024-01-03,S01,Aroma Blue Area,Islamabad,North,P01,Espresso,Coffee ,Member,Cash,1,350,0.1
+ORD-100087,2024-01-03,S01,Aroma Blue Area,Islamabad,North,P11,Butter Cookie,Bakery,Member,Cash,1,180,0.15
+ORD-100088,2024-01-22,S06,Aroma Tariq Road, Karachi,South,P01,Espresso,Coffee,Guest,Wallet,1,350,0.2
+ORD-100088,2024-01-22,S06,Aroma Tariq Road,Karachi,South,P04,Americano,COFFEE,Guest,Wallet,1,400,0
+ORD-100089,2024-01-16,S06,Aroma Tariq Road,Karachi,South,P09,Blueberry Muffin,Bakery ,Guest,Cash,2,350,0.15
+ORD-100090,2024-01-03,S04,Aroma DHA,Lahore,Central,P02,Latte,Coffee ,Member,Card,3,480,0.2
+ORD-100006,2024-01-25,S01,Aroma Blue Area,Islamabad,North,P05,Cold Brew,coffee,Member,Cash,1,550,0.1
+ORD-100023,2024-01-14,S05,Aroma Clifton,Karachi,South,P12,Chicken Sandwich,Snacks,Member,Cash,0,650,0.15

@@ -1,0 +1,121 @@
+StudentID,StudentName,CourseCode,CourseName,Quiz,Mid,Final,OEL,AttendancePercent,Semester
+2023017,Abdul Rafay,CS462,Parallel Processing and Distributed Computing,11,21,41,7,95,Fall 2025
+2023017,Abdul Rafay,CS481,Senior Design Project 1,14,25,45,9,77,Fall 2025
+2023017,Abdul Rafay,DS461,Big Data Analytics,13,21,40,8,84,Fall 2025
+2023017,Abdul Rafay,DS431,Data Warehousing & Business Intelligence,12,21,47,10,96,Fall 2025
+2023017,Abdul Rafay,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),8,18,31,6,93,Fall 2025
+2023029,Abdul Wadood Khan,CS462,Parallel Processing and Distributed Computing,15,24,50,10,97,Fall 2025
+2023029,Abdul Wadood Khan,CS481,Senior Design Project 1,14,20,50,10,95,Fall 2025
+2023029,Abdul Wadood Khan,DS461,Big Data Analytics,10,19,29,7,94,Fall 2025
+2023029,Abdul Wadood Khan,DS431,Data Warehousing & Business Intelligence,13,20,38,8,92,Fall 2025
+2023029,Abdul Wadood Khan,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),14,21,43,10,89,Fall 2025
+2023037,Abdullah Bin Zubair,CS462,Parallel Processing and Distributed Computing,10,18,29,5,81,Fall 2025
+2023037,Abdullah Bin Zubair,CS481,Senior Design Project 1,10,19,30,8,73,Fall 2025
+2023037,Abdullah Bin Zubair,DS461,Big Data Analytics,10,18,34,7,84,Fall 2025
+2023037,Abdullah Bin Zubair,DS431,Data Warehousing & Business Intelligence,11,17,36,7,85,Fall 2025
+2023037,Abdullah Bin Zubair,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),12,22,39,7,82,Fall 2025
+2023044,Abdullah Rehman,CS462,Parallel Processing and Distributed Computing,12,18,39,9,63,Fall 2025
+2023044,Abdullah Rehman,CS481,Senior Design Project 1,10,17,34,6,89,Fall 2025
+2023044,Abdullah Rehman,DS461,Big Data Analytics,11,24,40,7,86,Fall 2025
+2023044,Abdullah Rehman,DS431,Data Warehousing & Business Intelligence,11,14,35,8,75,Fall 2025
+2023044,Abdullah Rehman,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),12,20,43,6,83,Fall 2025
+2023049,Abdullah Yasin Anwar,CS462,Parallel Processing and Distributed Computing,10,18,23,7,70,Fall 2025
+2023049,Abdullah Yasin Anwar,CS481,Senior Design Project 1,9,19,41,7,87,Fall 2025
+2023049,Abdullah Yasin Anwar,DS461,Big Data Analytics,11,18,42,8,83,Fall 2025
+2023049,Abdullah Yasin Anwar,DS431,Data Warehousing & Business Intelligence,12,24,44,9,96,Fall 2025
+2023049,Abdullah Yasin Anwar,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),11,15,29,7,76,Fall 2025
+2023111,Ammar Yasar,CS462,Parallel Processing and Distributed Computing,8,19,36,8,75,Fall 2025
+2023111,Ammar Yasar,CS481,Senior Design Project 1,10,20,43,7,100,Fall 2025
+2023111,Ammar Yasar,DS461,Big Data Analytics,12,17,46,8,82,Fall 2025
+2023111,Ammar Yasar,DS431,Data Warehousing & Business Intelligence,12,22,35,9,100,Fall 2025
+2023111,Ammar Yasar,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),13,20,46,9,90,Fall 2025
+2023117,Anila Kiran,CS462,Parallel Processing and Distributed Computing,13,18,42,7,96,Fall 2025
+2023117,Anila Kiran,CS481,Senior Design Project 1,11,19,42,8,98,Fall 2025
+2023117,Anila Kiran,DS461,Big Data Analytics,12,21,43,7,94,Fall 2025
+2023117,Anila Kiran,DS431,Data Warehousing & Business Intelligence,8,12,34,5,82,Fall 2025
+2023117,Anila Kiran,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),11,17,38,9,86,Fall 2025
+2023123,Aqsa Zeeshan,CS462,Parallel Processing and Distributed Computing,12,17,31,7,94,Fall 2025
+2023123,Aqsa Zeeshan,CS481,Senior Design Project 1,7,15,29,5,87,Fall 2025
+2023123,Aqsa Zeeshan,DS461,Big Data Analytics,9,14,31,7,79,Fall 2025
+2023123,Aqsa Zeeshan,DS431,Data Warehousing & Business Intelligence,8,12,29,5,85,Fall 2025
+2023123,Aqsa Zeeshan,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),7,11,17,5,76,Fall 2025
+2023127,Arfah Habib,CS462,Parallel Processing and Distributed Computing,10,18,34,8,91,Fall 2025
+2023127,Arfah Habib,CS481,Senior Design Project 1,14,25,49,10,72,Fall 2025
+2023127,Arfah Habib,DS461,Big Data Analytics,15,23,46,10,75,Fall 2025
+2023127,Arfah Habib,DS431,Data Warehousing & Business Intelligence,15,21,48,10,89,Fall 2025
+2023127,Arfah Habib,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),15,22,46,9,98,Fall 2025
+2023131,Arsha Imran,CS462,Parallel Processing and Distributed Computing,10,15,32,7,84,Fall 2025
+2023131,Arsha Imran,CS481,Senior Design Project 1,8,20,34,6,59,Fall 2025
+2023131,Arsha Imran,DS461,Big Data Analytics,11,21,37,7,90,Fall 2025
+2023131,Arsha Imran,DS431,Data Warehousing & Business Intelligence,9,13,23,6,96,Fall 2025
+2023131,Arsha Imran,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),8,14,28,5,72,Fall 2025
+2023150,Azeem,CS462,Parallel Processing and Distributed Computing,15,23,45,10,100,Fall 2025
+2023150,Azeem,CS481,Senior Design Project 1,15,23,50,8,85,Fall 2025
+2023150,Azeem,DS461,Big Data Analytics,15,23,48,10,94,Fall 2025
+2023150,Azeem,DS431,Data Warehousing & Business Intelligence,15,24,50,10,85,Fall 2025
+2023150,Azeem,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),14,23,46,9,91,Fall 2025
+2023159,Batool Fatima,CS462,Parallel Processing and Distributed Computing,10,20,43,8,85,Fall 2025
+2023159,Batool Fatima,CS481,Senior Design Project 1,11,17,42,8,94,Fall 2025
+2023159,Batool Fatima,DS461,Big Data Analytics,8,16,41,7,72,Fall 2025
+2023159,Batool Fatima,DS431,Data Warehousing & Business Intelligence,12,19,37,8,92,Fall 2025
+2023159,Batool Fatima,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),13,23,43,9,77,Fall 2025
+2023180,Eiman,CS462,Parallel Processing and Distributed Computing,13,19,43,8,95,Fall 2025
+2023180,Eiman,CS481,Senior Design Project 1,14,22,39,8,100,Fall 2025
+2023180,Eiman,DS461,Big Data Analytics,13,21,39,7,88,Fall 2025
+2023180,Eiman,DS431,Data Warehousing & Business Intelligence,14,22,42,9,93,Fall 2025
+2023180,Eiman,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),12,20,43,7,82,Fall 2025
+2023202,Fatima Liaquat,CS462,Parallel Processing and Distributed Computing,10,19,33,7,92,Fall 2025
+2023202,Fatima Liaquat,CS481,Senior Design Project 1,13,21,37,10,93,Fall 2025
+2023202,Fatima Liaquat,DS461,Big Data Analytics,12,22,38,9,97,Fall 2025
+2023202,Fatima Liaquat,DS431,Data Warehousing & Business Intelligence,10,17,26,5,74,Fall 2025
+2023202,Fatima Liaquat,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),10,19,38,8,92,Fall 2025
+2023219,Hamza Bin Aamir,CS462,Parallel Processing and Distributed Computing,11,15,32,6,74,Fall 2025
+2023219,Hamza Bin Aamir,CS481,Senior Design Project 1,8,15,22,5,81,Fall 2025
+2023219,Hamza Bin Aamir,DS461,Big Data Analytics,8,13,24,6,84,Fall 2025
+2023219,Hamza Bin Aamir,DS431,Data Warehousing & Business Intelligence,8,13,18,5,81,Fall 2025
+2023219,Hamza Bin Aamir,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),7,11,17,4,75,Fall 2025
+2023234,Hasnain Ali Ahmed,CS462,Parallel Processing and Distributed Computing,11,17,30,7,83,Fall 2025
+2023234,Hasnain Ali Ahmed,CS481,Senior Design Project 1,11,16,30,7,78,Fall 2025
+2023234,Hasnain Ali Ahmed,DS461,Big Data Analytics,8,13,27,6,77,Fall 2025
+2023234,Hasnain Ali Ahmed,DS431,Data Warehousing & Business Intelligence,12,22,41,9,66,Fall 2025
+2023234,Hasnain Ali Ahmed,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),9,15,37,6,93,Fall 2025
+2023237,Hassam Mir,CS462,Parallel Processing and Distributed Computing,13,21,41,9,78,Fall 2025
+2023237,Hassam Mir,CS481,Senior Design Project 1,12,22,50,8,89,Fall 2025
+2023237,Hassam Mir,DS461,Big Data Analytics,13,20,44,9,95,Fall 2025
+2023237,Hassam Mir,DS431,Data Warehousing & Business Intelligence,12,20,35,7,81,Fall 2025
+2023237,Hassam Mir,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),12,23,42,8,95,Fall 2025
+2023299,Malik Ahmed Abdullah,CS462,Parallel Processing and Distributed Computing,13,20,45,8,91,Fall 2025
+2023299,Malik Ahmed Abdullah,CS481,Senior Design Project 1,14,21,50,9,96,Fall 2025
+2023299,Malik Ahmed Abdullah,DS461,Big Data Analytics,10,14,41,8,73,Fall 2025
+2023299,Malik Ahmed Abdullah,DS431,Data Warehousing & Business Intelligence,8,17,29,6,80,Fall 2025
+2023299,Malik Ahmed Abdullah,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),10,18,31,7,88,Fall 2025
+2023303,Marium Imran,CS462,Parallel Processing and Distributed Computing,10,15,33,6,97,Fall 2025
+2023303,Marium Imran,CS481,Senior Design Project 1,10,16,32,6,81,Fall 2025
+2023303,Marium Imran,DS461,Big Data Analytics,10,17,39,6,83,Fall 2025
+2023303,Marium Imran,DS431,Data Warehousing & Business Intelligence,11,20,43,9,92,Fall 2025
+2023303,Marium Imran,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),9,15,33,5,74,Fall 2025
+2023331,Muhammad Sanawar,CS462,Parallel Processing and Distributed Computing,10,17,41,7,92,Fall 2025
+2023331,Muhammad Sanawar,CS481,Senior Design Project 1,13,22,41,7,87,Fall 2025
+2023331,Muhammad Sanawar,DS461,Big Data Analytics,12,20,43,7,93,Fall 2025
+2023331,Muhammad Sanawar,DS431,Data Warehousing & Business Intelligence,13,23,45,10,93,Fall 2025
+2023331,Muhammad Sanawar,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),12,21,42,7,100,Fall 2025
+2023334,Momina Najeeb,CS462,Parallel Processing and Distributed Computing,9,19,36,8,88,Fall 2025
+2023334,Momina Najeeb,CS481,Senior Design Project 1,8,16,24,5,68,Fall 2025
+2023334,Momina Najeeb,DS461,Big Data Analytics,9,17,29,6,100,Fall 2025
+2023334,Momina Najeeb,DS431,Data Warehousing & Business Intelligence,8,16,32,5,72,Fall 2025
+2023334,Momina Najeeb,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),10,15,33,6,88,Fall 2025
+2023345,Muhammad Abdullah Farrukh,CS462,Parallel Processing and Distributed Computing,14,23,50,10,87,Fall 2025
+2023345,Muhammad Abdullah Farrukh,CS481,Senior Design Project 1,14,25,50,10,89,Fall 2025
+2023345,Muhammad Abdullah Farrukh,DS461,Big Data Analytics,14,21,47,9,94,Fall 2025
+2023345,Muhammad Abdullah Farrukh,DS431,Data Warehousing & Business Intelligence,11,21,43,8,96,Fall 2025
+2023345,Muhammad Abdullah Farrukh,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),13,24,40,9,90,Fall 2025
+2023362,Ahmad Rasheed,CS462,Parallel Processing and Distributed Computing,10,17,30,7,98,Fall 2025
+2023362,Ahmad Rasheed,CS481,Senior Design Project 1,10,12,26,5,89,Fall 2025
+2023362,Ahmad Rasheed,DS461,Big Data Analytics,5,13,27,5,100,Fall 2025
+2023362,Ahmad Rasheed,DS431,Data Warehousing & Business Intelligence,9,16,31,7,71,Fall 2025
+2023362,Ahmad Rasheed,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),5,15,26,6,100,Fall 2025
+2023363,Muhammad Ahmed,CS462,Parallel Processing and Distributed Computing,9,15,29,6,89,Fall 2025
+2023363,Muhammad Ahmed,CS481,Senior Design Project 1,10,16,36,7,82,Fall 2025
+2023363,Muhammad Ahmed,DS461,Big Data Analytics,10,16,40,7,76,Fall 2025
+2023363,Muhammad Ahmed,DS431,Data Warehousing & Business Intelligence,11,16,42,8,93,Fall 2025
+2023363,Muhammad Ahmed,DS462,Generative AI with LLMs (DS Specialization Elective - Breadth II),10,14,37,7,81,Fall 2025
