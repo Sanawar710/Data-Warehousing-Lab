@@ -1,0 +1,21 @@
+﻿ProductID,ProductName,Category,Subcategory,Brand,ListPrice,UnitCost
+PR001,Velvet Matte Lipstick,Makeup,Lips,LuxeGlow,18,7.2
+PR002,Hydra Shine Lip Gloss,Makeup,Lips,LuxeGlow,14,5.1
+PR003,Radiant Foundation,Makeup,Face,PureTone,32,13.5
+PR004,Soft Blur Concealer,Makeup,Face,PureTone,22,8.4
+PR005,Precision Eyeliner,Makeup,Eyes,EyeMuse,12,3.8
+PR006,Volume Mascara,Makeup,Eyes,EyeMuse,19,6.7
+PR007,Daily Hydration Cream,Skincare,Moisturizer,DermaBloom,28,10.2
+PR008,Vitamin C Serum,Skincare,Serum,DermaBloom,39,15.4
+PR009,Gentle Foaming Cleanser,Skincare,Cleanser,DermaBloom,21,7.5
+PR010,SPF 50 Sunscreen,Skincare,Sun Care,SunGuard,25,9.1
+PR011,Repair Hair Mask,Haircare,Treatment,SilkRoot,24,8.8
+PR012,Argan Hair Oil,Haircare,Treatment,SilkRoot,17,5.9
+PR013,Floral Eau de Parfum,Fragrance,Perfume,AuraScents,65,27.0
+PR014,Citrus Body Mist,Fragrance,Body Spray,AuraScents,26,9.8
+PR015,Nourishing Body Lotion,Body Care,Lotion,SoftTouch,16,5.4
+PR016,Exfoliating Body Scrub,Body Care,Scrub,SoftTouch,20,7.1
+PR017,Makeup Brush Set,Tools,Brushes,ArtistryKit,30,11.0
+PR018,Blending Sponge Duo,Tools,Sponges,ArtistryKit,10,2.6
+PR019,Brow Definer Pencil,Makeup,Eyes,EyeMuse,11,3.2
+PR020,Overnight Repair Serum,Skincare,Serum,DermaBloom,45,18.0

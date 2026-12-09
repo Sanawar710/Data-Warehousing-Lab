@@ -1,0 +1,13 @@
+﻿VenueID,Ground_Name,City,Country,Capacity
+V01,GADDAFI STADIUM,lahore,Pak,30000
+V02,National Bank Cricket Arena,Karachi,Pakistan,45000
+v03,Rawalpindi Cricket Stadium,Rawalpindi,Pak,45000
+V04,Multan Cricket Stadium,multan,Pakistan,25000
+V05,DUBAI INTERNATIONAL CRICKET STADIUM,Dubai,UAE,25000
+V06,Melbourne Cricket Ground,Melbourne,Australia,30000
+V07,Kensington Oval,bridgetown,Barbados,34000
+v08,R. Premadasa Stadium,Colombo,Sri Lanka,60000
+V09,EDGBASTON,Birmingham,England,34000
+V10,Eden Gardens,kolkata,India,50000
+V01,Gaddafi Stadium,Lahore ,Pakistan,27000
+VXX,Unknown Ground,???,N/A,-

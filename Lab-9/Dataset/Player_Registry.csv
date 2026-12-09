@@ -1,0 +1,22 @@
+﻿PlayerID,PlayerFullName,PlayingRole,BattingStyle,BowlingStyle,Nationality,Age
+P001,Babar Azam,Top-order Batter,Right-hand bat,Right-arm offbreak,PAKISTAN,31
+P002,Muhammad Rizwan,Wicketkeeper Batter,Right-hand bat,,Pakistan,26
+P003,Fakhar Zaman,Opening Batter,Left-hand bat,Slow left-arm orthodox,PAKISTAN,31
+P004,Shaheen Shah Afridi,Bowler,Left-hand bat,Left-arm fast,Pakistan,28
+P005,Haris Rauf,Bowler,Right-hand bat,Right-arm fast,PAKISTAN,38
+P006,Shadab Khan,All-rounder,Right-hand bat,Right-arm legbreak,Pak,26
+P007,Iftikhar Ahmed,All-rounder,Right-hand bat,Right-arm offbreak,Pak,27
+P008,Naseem Shah,Bowler,Right-hand bat,Right-arm fast,Pakistan,34
+P009,Imam-ul-Haq,Opening Batter,Left-hand bat,,Pak,32
+P010,Abdullah Shafique,Top-order Batter,Right-hand bat,,PAKISTAN,25
+P011,Saim Ayub,Opening Batter,Left-hand bat,Slow left-arm orthodox,Pak,29
+P012,Usman Khan,Wicketkeeper Batter,Right-hand bat,,Pakistan,34
+P013,Abrar Ahmed,Bowler,Right-hand bat,Right-arm legbreak,Pak,27
+P014,Muhammad Nawaz,All-rounder,Left-hand bat,Slow left-arm orthodox,Pak,37
+P015,Imad Wasim,All-rounder,Left-hand bat,Slow left-arm orthodox,Pak,26
+P016,Hasan Ali,Bowler,Right-hand bat,Right-arm fast,Pak,37
+P017,Agha Salman,All-rounder,Right-hand bat,Right-arm offbreak,Pak,29
+P018,Mohammad Wasim Jr,Bowler,Right-hand bat,Right-arm fast,PAKISTAN,25
+ p001 ,Babar Azam,Batter,Right Hand,Off spin,PAK,30
+P006,Shadab Khan ,All Rounder,RHB,Leg spin,Pakistan,26
+P777,Retired Sample,Unknown,-,-,Pakistan,N/A

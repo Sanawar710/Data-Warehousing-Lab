@@ -1,0 +1,146 @@
+﻿Match_ID,Player_Code,Batter,Runs_Scored,Balls_Faced,4s,6s,Strike_Rate,Dismissal_Status,Representing
+PKM001, p009 ,Imam-ul-Haq,3 runs,18,0,0,16.67,out,Pakistan
+PKM001,P012,Usman Khan,37,47,3,3,78.72,out,India
+PKM001,P007,Iftikhar Ahmed,7,34,1,0,20.59,out,Pakistan
+PKM001,P014,Mohammad Nawaz,80,96,0,4,83.33,out,India
+PKM001,P003,Fakhar Zaman,27,44,0,0,61.36,out,Pakistan
+PKM001,P011,Saim Ayub,22,43,5,0,51.16,out,India
+PKM002,P018,Mohammad Wasim Jr,66,94,9,5,70.21,out,Pakistan
+PKM002,P011,Saim Ayub,35,38,3,3,92.11,out,Australia
+PKM002,P010,Abdullah Shafique,63,76,1,1,82.89,out,Pakistan
+PKM002,P001,Babar Azam,46,52,4,0,88.46,out,Australia
+PKM002,P014,Mohammad Nawaz,25,25,0,0,100.0,out,Pakistan
+PKM002,P013,Abrar Ahmed,90,99,3,0,90.91,out,Australia
+PKM003,P010,Abdullah Shafique,78,78,0,6,100.0,not out,Pakistan
+PKM003,P015,Imad Wasim,51,60,8,1,85.0,out,England
+PKM003,P008,Naseem Shah,80,85,7,1,94.12,out,Pakistan
+PKM003,P005,Haris Rauf,29,55,4,1,52.73,out,England
+PKM003,P003,Fakhar Zaman,65,94,1,6,69.15,out,Pakistan
+PKM003,P007,Iftikhar Ahmed,22,56,5,0,39.29,out,England
+PKM004,P004,Shaheen Shah Afridi,70,93,3,4,75.27,out,Pakistan
+PKM004, p017 ,Agha Salman,89,95,0,3,93.68,out,New Zealand
+PKM004,P008,Naseem Shah,77,95,1,1,81.05,out,Pakistan
+PKM004,P001,Babar Azam,49,61,4,1,80.33,out,New Zealand
+PKM004,P011,Saim Ayub,83,115,10,2,72.17,out,Pakistan
+PKM004,P013,Abrar Ahmed,0,18,0,0,0.0,not out,New Zealand
+PKM005,P012,Usman Khan,51,73,8,0,69.86,not out,Pakistan
+PKM005,P010,Abdullah Shafique,55,86,6,5,63.95,out,South Africa
+PKM005,P003,Fakhar Zaman,61,90,8,3,67.78,out,Pakistan
+PKM005,P014,Mohammad Nawaz,93,103,7,2,90.29,not out,South Africa
+PKM005,P002,Mohammad Rizwan,54,55,1,3,98.18,out,Pakistan
+PKM005,P013,Abrar Ahmed,16,42,1,2,38.1,out,South Africa
+PKM006,P014,Mohammad Nawaz,49,62,2,5,79.03,not out,Pakistan
+PKM006,P006,Shadab Khan,47 runs,73,9,1,64.38,not out,Sri Lanka
+PKM006,P015,Imad Wasim,49,55,7,3,89.09,not out,Pakistan
+PKM006,P017,Agha Salman,81,105,8,0,77.14,out,Sri Lanka
+PKM006,P001,Babar Azam,61,84,9,4,72.62,out,Pakistan
+PKM006,P010,Abdullah Shafique,53,70,0,4,75.71,out,Sri Lanka
+PKM007,P006,Shadab Khan,77,112,0,3,68.75,not out,Pakistan
+PKM007,P009,Imam-ul-Haq,77,95,7,4,81.05,out,Bangladesh
+PKM007, p004 ,Shaheen Shah Afridi,21,55,5,0,38.18,not out,Pakistan
+PKM007,P010,Abdullah Shafique,36,40,3,4,90.0,out,Bangladesh
+PKM007,P001,Babar Azam,93,126,5,1,73.81,out,Pakistan
+PKM007,P012,Usman Khan,61,74,4,1,82.43,out,Bangladesh
+PKM008,P004,Shaheen Shah Afridi,30,45,6,1,66.67,not out,Pakistan
+PKM008,P017,Agha Salman,72,107,6,6,67.29,not out,Afghanistan
+PKM008,P014,Mohammad Nawaz,33,68,7,0,48.53,out,Pakistan
+PKM008,P003,Fakhar Zaman,90,105,3,0,85.71,out,Afghanistan
+PKM008,P016,Hasan Ali,8,8,2,0,100.0,out,Pakistan
+PKM008,P007,Iftikhar Ahmed,5,12,1,0,41.67,out,Afghanistan
+PKM009,P005,Haris Rauf,2,14,0,0,14.29,out,Pakistan
+PKM009,P018,Mohammad Wasim Jr,44,59,9,1,74.58,out,West Indies
+PKM009,P014,Mohammad Nawaz,58,71,8,0,81.69,not out,Pakistan
+PKM009,P015,Imad Wasim,14,30,1,1,46.67,not out,West Indies
+PKM009,P012,Usman Khan,77,89,9,5,86.52,out,Pakistan
+PKM009,P017,Agha Salman,31,47,3,3,65.96,out,West Indies
+PKM010,P009,Imam-ul-Haq,48,79,3,6,60.76,out,Pakistan
+PKM010,P014,Mohammad Nawaz,83,100,10,5,83.0,out,India
+PKM010,P007,Iftikhar Ahmed,44,79,10,0,55.7,out,Pakistan
+PKM010, p012 ,Usman Khan,9,11,2,0,81.82,out,India
+PKM010,P016,Hasan Ali,33,35,3,3,94.29,out,Pakistan
+PKM010,P013,Abrar Ahmed,9,14,2,0,64.29,out,India
+PKM011,P003,Fakhar Zaman,16,18,4,0,88.89,out,Pakistan
+PKM011,P010,Abdullah Shafique,54,68,5,5,79.41,out,Australia
+PKM011,P018,Mohammad Wasim Jr,46 runs,49,2,4,93.88,not out,Pakistan
+PKM011,P011,Saim Ayub,36,60,6,2,60.0,not out,Australia
+PKM011,P005,Haris Rauf,14,30,1,1,46.67,out,Pakistan
+PKM011,P014,Mohammad Nawaz,57,66,1,3,86.36,out,Australia
+PKM012,P001,Babar Azam,11,31,2,0,35.48,out,Pakistan
+PKM012,P009,Imam-ul-Haq,93,111,9,1,83.78,out,England
+PKM012,P005,Haris Rauf,23,56,2,0,41.07,not out,Pakistan
+PKM012,P002,Mohammad Rizwan,41,63,4,3,65.08,out,England
+PKM012,P006,Shadab Khan,31,55,0,3,56.36,out,Pakistan
+PKM012,P014,Mohammad Nawaz,7,42,1,0,16.67,out,England
+PKM013,P016,Hasan Ali,8,14,2,0,57.14,not out,Pakistan
+PKM013,P018,Mohammad Wasim Jr,34,47,8,0,72.34,out,New Zealand
+PKM013,P004,Shaheen Shah Afridi,92,121,4,4,76.03,not out,Pakistan
+PKM013,P001,Babar Azam,25,52,6,0,48.08,out,New Zealand
+PKM013, p013 ,Abrar Ahmed,15,36,3,0,41.67,out,Pakistan
+PKM013,P010,Abdullah Shafique,8,43,2,0,18.6,not out,New Zealand
+PKM014,P007,Iftikhar Ahmed,15,33,2,0,45.45,out,Pakistan
+PKM014,P001,Babar Azam,7,36,1,0,19.44,out,South Africa
+PKM014,P002,Mohammad Rizwan,64,94,10,0,68.09,out,Pakistan
+PKM014,P003,Fakhar Zaman,57,78,7,2,73.08,out,South Africa
+PKM014,P013,Abrar Ahmed,65,75,3,6,86.67,out,Pakistan
+PKM014,P018,Mohammad Wasim Jr,89,122,10,1,72.95,not out,South Africa
+PKM015,P008,Naseem Shah,43,58,9,0,74.14,out,Pakistan
+PKM015,P015,Imad Wasim,6,18,1,0,33.33,out,Sri Lanka
+PKM015,P009,Imam-ul-Haq,7,7,1,0,100.0,out,Pakistan
+PKM015,P017,Agha Salman,55,82,9,1,67.07,out,Sri Lanka
+PKM015,P007,Iftikhar Ahmed,58,80,4,4,72.5,not out,Pakistan
+PKM015,P001,Babar Azam,82,92,1,1,89.13,out,Sri Lanka
+PKM016,P001,Babar Azam,82,87,10,5,94.25,not out,Pakistan
+PKM016,P017,Agha Salman,91,103,1,0,88.35,not out,Bangladesh
+PKM016,P014,Mohammad Nawaz,66,94,7,1,70.21,not out,Pakistan
+PKM016,P005,Haris Rauf,37 runs,39,9,0,94.87,out,Bangladesh
+PKM016,P002,Mohammad Rizwan,21,45,5,0,46.67,out,Pakistan
+PKM016, p012 ,Usman Khan,61,75,8,1,81.33,out,Bangladesh
+PKM017,P008,Naseem Shah,69,85,1,1,81.18,out,Pakistan
+PKM017,P012,Usman Khan,27,27,0,1,100.0,out,Afghanistan
+PKM017,P002,Mohammad Rizwan,2,15,0,0,13.33,out,Pakistan
+PKM017,P009,Imam-ul-Haq,8,35,2,0,22.86,out,Afghanistan
+PKM017,P018,Mohammad Wasim Jr,64,98,6,2,65.31,out,Pakistan
+PKM017,P006,Shadab Khan,11,34,2,0,32.35,not out,Afghanistan
+PKM018,P013,Abrar Ahmed,57,79,4,4,72.15,not out,Pakistan
+PKM018,P005,Haris Rauf,58,70,1,2,82.86,out,West Indies
+PKM018,P002,Mohammad Rizwan,43,75,4,1,57.33,not out,Pakistan
+PKM018,P012,Usman Khan,11,22,2,0,50.0,out,West Indies
+PKM018,P017,Agha Salman,90,92,4,4,97.83,not out,Pakistan
+PKM018,P011,Saim Ayub,57,89,7,1,64.04,out,West Indies
+PKM019,P006,Shadab Khan,12,32,3,0,37.5,out,Pakistan
+PKM019,P003,Fakhar Zaman,75,77,5,3,97.4,not out,India
+PKM019,P008,Naseem Shah,68,71,7,2,95.77,out,Pakistan
+PKM019,P007,Iftikhar Ahmed,33,33,4,2,100.0,out,India
+PKM019,P011,Saim Ayub,66,78,2,3,84.62,out,Pakistan
+PKM019,P018,Mohammad Wasim Jr,77,82,3,5,93.9,out,India
+PKM020, p012 ,Usman Khan,33,61,7,0,54.1,out,Pakistan
+PKM020,P009,Imam-ul-Haq,73,83,7,1,87.95,out,Australia
+PKM020,P010,Abdullah Shafique,46,69,4,5,66.67,not out,Pakistan
+PKM020,P016,Hasan Ali,84,108,4,2,77.78,out,Australia
+PKM020,P004,Shaheen Shah Afridi,58,63,6,5,92.06,out,Pakistan
+PKM020,P017,Agha Salman,95,130,10,3,73.08,out,Australia
+PKM021,P001,Babar Azam,26,46,1,3,56.52,out,Pakistan
+PKM021,P007,Iftikhar Ahmed,95,106,10,1,89.62,not out,England
+PKM021,P014,Mohammad Nawaz,39,47,8,1,82.98,out,Pakistan
+PKM021,P008,Naseem Shah,51,55,10,1,92.73,not out,England
+PKM021,P009,Imam-ul-Haq,28 runs,33,7,0,84.85,out,Pakistan
+PKM021,P012,Usman Khan,31,43,6,1,72.09,out,England
+PKM022,P014,Mohammad Nawaz,61,61,4,2,100.0,out,Pakistan
+PKM022,P007,Iftikhar Ahmed,84,102,3,1,82.35,out,New Zealand
+PKM022,P001,Babar Azam,86,89,1,2,96.63,out,Pakistan
+PKM022,P016,Hasan Ali,90,109,9,6,82.57,not out,New Zealand
+PKM022,P009,Imam-ul-Haq,73,78,5,2,93.59,out,Pakistan
+PKM022,P003,Fakhar Zaman,7,26,1,0,26.92,not out,New Zealand
+PKM023,P015,Imad Wasim,57,62,6,3,91.94,out,Pakistan
+PKM023, p013 ,Abrar Ahmed,42,59,3,2,71.19,out,South Africa
+PKM023,P008,Naseem Shah,28,59,5,1,47.46,out,Pakistan
+PKM023,P004,Shaheen Shah Afridi,79,83,2,2,95.18,out,South Africa
+PKM023,P001,Babar Azam,21,51,5,0,41.18,out,Pakistan
+PKM023,P018,Mohammad Wasim Jr,89,102,8,5,87.25,out,South Africa
+PKM024,P018,Mohammad Wasim Jr,15,41,3,0,36.59,out,Pakistan
+PKM024,P015,Imad Wasim,79,112,3,5,70.54,not out,Sri Lanka
+PKM024,P007,Iftikhar Ahmed,33,48,0,1,68.75,not out,Pakistan
+PKM024,P008,Naseem Shah,74,95,1,4,77.89,out,Sri Lanka
+PKM024,P013,Abrar Ahmed,52,53,5,2,98.11,out,Pakistan
+PKM024,P005,Haris Rauf,27,31,2,3,87.1,out,Sri Lanka
+PKM001,P007,Iftikhar Ahmed,7,34,1,0,20.59,out,Pakistan
